@@ -1,0 +1,82 @@
+{
+  "mapID": [
+    "End_of_line"
+  ],
+  "x": 203,
+  "y": 316,
+  "scale": 1.0,
+  "svgScale": 8.0,
+  "disableDimming": false,
+  "mapLayers": [
+    {
+      "minHeight": null,
+      "maxHeight": null,
+      "filename": "EndOfLine.svg"
+    },
+    {
+      "minHeight": null,
+      "maxHeight": -24.8,
+      "filename": "EndOfLine_depot_lower.svg"
+    },
+    {
+      "minHeight": -24.8,
+      "maxHeight": -21.6,
+      "filename": "EndOfLine_depot_middle.svg"
+    },
+    {
+      "minHeight": 4.6,
+      "maxHeight": 6.4,
+      "filename": "EndOfLine_terragroup.svg"
+    },
+    {
+      "minHeight": 6.4,
+      "maxHeight": 8.5,
+      "filename": "EndOfLine_helix_075.svg"
+    },
+    {
+      "minHeight": 8.5,
+      "maxHeight": 10.5,
+      "filename": "EndOfLine_living.svg"
+    },
+    {
+      "minHeight": 10.5,
+      "maxHeight": 12.5,
+      "filename": "EndOfLine_helix_115.svg"
+    },
+    {
+      "minHeight": 12.5,
+      "maxHeight": 14.5,
+      "filename": "EndOfLine_helix_135.svg"
+    },
+    {
+      "minHeight": 14.5,
+      "maxHeight": 16.5,
+      "filename": "EndOfLine_helix_155.svg"
+    },
+    {
+      "minHeight": 16.5,
+      "maxHeight": 18.5,
+      "filename": "EndOfLine_medical.svg"
+    },
+    {
+      "minHeight": 18.5,
+      "maxHeight": 20.5,
+      "filename": "EndOfLine_helix_195.svg"
+    },
+    {
+      "minHeight": 20.5,
+      "maxHeight": 22.5,
+      "filename": "EndOfLine_helix_215.svg"
+    },
+    {
+      "minHeight": 22.5,
+      "maxHeight": 24.4,
+      "filename": "EndOfLine_helix_235.svg"
+    },
+    {
+      "minHeight": 24.4,
+      "maxHeight": null,
+      "filename": "EndOfLine_upper.svg"
+    }
+  ]
+}
